@@ -1,0 +1,11 @@
+{
+	"name": "Edit Before Approve",
+	"uri": "https://github.com/kuddus95/",
+	"description": "Lets moderators edit a question in the moderation queue before approving it.",
+	"version": "2.0",
+	"date": "2026-11-15",
+	"author": "Aman", 
+	"author_uri": "http://www.ask-ans.com",
+	"license": "GPLv2",
+	"load_order": "after_db_init"
+}
